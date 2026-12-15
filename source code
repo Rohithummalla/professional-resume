@@ -78,6 +78,7 @@
     \faLinkedin\ \href{https://www.linkedin.com/in/rohithummalla}{LinkedIn}
      \quad
    \faGithub\ \href{https://github.com/rohithummalla}{GitHub}
+   
 \end{center}
 
 
@@ -115,7 +116,7 @@ Sarvodaya E Techno School
 
 \textbf{GPA:} 7.3/10
 
-\vspace{0.2cm}
+\vspace{0cm}
 
 
 % ---------- Skills ----------
@@ -148,66 +149,80 @@ Git, GitHub \\
 \section*{Projects}
 
 \projectHeading
-    {Sentiment Analysis on Amazon Reviews}
-    {Python, NLP, Machine Learning}
-
+    {Ticket Demand Forecasting \& Predictive Decision Support System}
+   {\href{https://github.com/Rohithummalla/Short-Term-Ferry-Ticket-Demand-Forecasting-Predictive-Decision-Support-System}
+{\textcolor{blue}{\faGithub\ Github link}}}
+    
 \begin{itemize}
-    \item Developed a sentiment analysis system to classify Amazon
-    customer reviews into positive, negative, and neutral categories.
+    \item Analyzed over a decade of historical Toronto Island Ferry
+    ticket data to develop a short-term demand forecasting system
+    for ticket sales and redemptions across 15-minute, 30-minute,
+    1-hour, and 2-hour intervals.
 
-    \item Performed text preprocessing, including cleaning,
-    tokenization, and removal of unwanted punctuation or characters.
+    \item Performed data preprocessing, exploratory analysis, and
+    time-series feature engineering using lag variables, rolling
+    statistics, and calendar-based features to identify demand
+    trends and temporal patterns.
 
-    \item Applied TF-IDF vectorization for feature extraction and
-    engineered a Support Vector Machine (SVM) classifier.
+    \item Implemented and evaluated Naive, Moving Average,
+    Random Forest, and Gradient Boosting models using MAE,
+    RMSE, and MAPE, achieving up to 39\% lower MAE than the
+    Naive baseline at the 2-hour forecasting horizon.
 
-    \item Implemented model evaluation frameworks and structured
-    a real-time prediction function to analyze incoming custom reviews.
+    \item Developed an interactive Streamlit dashboard featuring
+    demand forecasting, KPI cards, 90\% prediction intervals,
+    model performance comparisons, and 72-hour backtesting
+    to support data-driven operational decisions.
+    
+\textbf{Technologies Used :} (Python, Pandas, NumPy, Streamlit, Google Colab, Git)
 \end{itemize}
 
 \vspace{4pt}
 
 \projectHeading
-    {Employee Performance Analysis Dashboard}
-    {SQL, Excel, Power BI}
+    { Top 50 Playlist Performance and Song Popularity Trend Analysis}
+   {\href{https://github.com/Rohithummalla/United-States-Top-50-Playlist-Performance-and-Song-Popularity-Trend-Analysis}
+{\textcolor{blue}{\faGithub\ Github link }}}
+    
 
 \begin{itemize}
-    \item Analyzed operational corporate datasets to identify
-    department-level trends in performance ratings, compensation
-    structure, and worker job satisfaction.
+    \item Analyzed historical US Top 50 playlist data to identify
+    song popularity trends, ranking movements, chart persistence,
+    and artist performance using SQL and Python.
 
-    \item Cleaned, filtered, and transformed complex raw HR datasets
-    using Microsoft Excel and Power Query to prepare analytics-ready
-    structures.
+    \item Performed data cleaning, preprocessing, and exploratory
+    data analysis (EDA), applying SQL queries and Pandas
+    aggregations to extract meaningful insights from playlist data.
 
-    \item Developed custom SQL queries employing window functions,
-    groupings, and multi-field aggregations to establish baseline
-    workforce performance metrics.
+    \item Developed key performance indicators (KPIs), including
+    Average Rank, Best Rank, Rank Volatility, Charting Days,
+    Average Popularity, and Artist Dominance to evaluate
+    song and artist performance.
 
-    \item Designed and deployed an interactive Power BI dashboard
-    featuring dynamic KPIs, matrix cross-charts, and timeline slicers.
+    \item Built an interactive Streamlit dashboard with Plotly
+    visualizations, dynamic filters, artist performance
+    leaderboards, popularity trend analysis, and CSV export
+    functionality for data-driven insights.
+    
+   \textbf{Technologies Used :}   (SQL, Python, Pandas, NumPy,
+Streamlit, Google Colab, Git)
 \end{itemize}
-
+    
+\vspace{4pt}
 % ---------- Extracurricular Activities ----------
   \section{Extracurricular Activities}
 \begin{itemize}
     \item Participated in technical events and college activities, 
     demonstrating adaptability and collaboration in diverse team environments.
 
-
-
     \item Participated in technical discussions and knowledge-sharing sessions 
     to improve communication and presentation skills.
 
-
     \item Actively explored data analytics concepts, like SQL, 
     data cleaning, and data visualization through self-directed learning.
-
+    
     \item Demonstrated time management and accountability while balancing 
-         academic responsibilities with technical skill development.
-
-
+     academic responsibilities with technical skill development.
 \end{itemize}
 % ---------- End ----------
 \end{document}
-
